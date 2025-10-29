@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "home": "Ballina",
+    "about": "Rreth Nesh",
+    "services": "Shërbimet",
+    "dentalTourism": "Turizmi Dental",
+    "biography": "Biografia",
+    "gallery": "Galeria",
+    "contact": "Kontakti"
+  },
+  "common": {
+    "learnMore": "Mëso Më Shumë",
+    "bookAppointment": "Rezervo Termin",
+    "contactUs": "Na Kontaktoni",
+    "readMore": "Lexo Më Shumë",
+    "phone": "Telefon",
+    "email": "Email",
+    "address": "Adresa",
+    "hours": "Orët e Punës"
+  },
+  "home": {
+    "title": "Klinika Dentare Dr. Fuati",
+    "subtitle": "Prof.Ass.Dr. Fuat Bislimi - Specialist Protetist",
+    "description": "Ofrojmë shërbime dentare të avancuara në Kumanovë, Maqedonia e Veriut. Ekspertizë profesionale në protetikë, implantë dentare dhe kirurgji orale.",
+    "heroButton": "Rezervo Termin",
+    "welcomeTitle": "Mirë se vini në Klinikën Dentare Dr. Fuati",
+    "welcomeDescription": "Për mbi 15 vjet, ofrojmë kujdes dentar të shkallës së lartë për pacientët vendas dhe ndërkombëtarë. Ekspertiza jonë në protetikë dhe implantë dentare na bën destinacionin e zgjedhjes për turizmin dental.",
+    "servicesTitle": "Shërbimet Tona",
+    "servicesSubtitle": "Kujdes dentar i plotë dhe personalizuar",
+    "tourismTitle": "Turizmi Dental",
+    "tourismDescription": "Kombinoni pushimet tuaja me kujdesin dentar të shkallës së lartë në Maqedoninë e Veriut.",
+    "testimonialsTitle": "Çfarë Thonë Pacientët Tanë",
+    "testimonialsSubtitle": "Përvojat e vërteta të pacientëve tanë"
+  },
+  "about": {
+    "title": "Rreth Nesh",
+    "subtitle": "Klinika Dentare Dr. Fuati",
+    "description": "Klinika jonë dentare është e pajisur me teknologjinë më të fundit dhe ofron shërbime dentare të shkallës së lartë në një mjedis të rehatshëm dhe profesional.",
+    "mission": "Misioni Ynë",
+    "missionText": "Të ofrojmë kujdes dentar të shkallës së lartë që përmirëson jetën e pacientëve tanë përmes teknologjisë së avancuar dhe ekspertizës profesionale.",
+    "vision": "Vizioni Ynë",
+    "visionText": "Të jemi klinika dentare më e besueshme dhe e avancuar në rajon, duke ofruar shërbime të shkallës ndërkombëtare.",
+    "values": "Vlerat Tona",
+    "valuesText": "Profesionalizëm, integritet, kujdes për pacientin dhe përmirësim i vazhdueshëm janë vlerat që na udhëheqin në çdo ndërveprim me pacientët tanë."
+  },
+  "services": {
+    "title": "Shërbimet Tona",
+    "subtitle": "Kujdes dentar i plotë dhe personalizuar",
+    "prosthodontics": {
+      "title": "Protetika",
+      "description": "Kurimi dhe rikrijimi i funksionit dhe pamjes së dhëmbëve përmes protetikave të avancuara."
+    },
+    "implants": {
+      "title": "Implantë Dentare",
+      "description": "Zëvendësimi i dhëmbëve të humbur me implantë dentare të cilësisë së lartë."
+    },
+    "surgery": {
+      "title": "Kirurgjia Orale",
+      "description": "Procedura kirurgjikale të sigurta dhe të avancuara për probleme të ndryshme orale."
+    },
+    "tourism": {
+      "title": "Turizmi Dental",
+      "description": "Paketa të veçanta për pacientët ndërkombëtarë që dëshirojnë të kombinojnë kujdesin dentar me pushimet."
+    },
+    "aesthetic": {
+      "title": "Estetika Dentare",
+      "description": "Përmirësimi i pamjes së buzëve dhe dhëmbëve për një buzëqeshje më të bukur."
+    }
+  },
+  "dentalTourism": {
+    "title": "Turizmi Dental",
+    "subtitle": "Kombinoni pushimet tuaja me kujdesin dentar të shkallës së lartë",
+    "description": "Maqedonia e Veriut ofron një destinacion ideal për turizmin dental, duke kombinuar kujdesin dentar të shkallës së lartë me bukurinë natyrore dhe kulturën e pasur të rajonit.",
+    "whyChoose": "Pse të Zgjidhni Maqedoninë e Veriut?",
+    "advantages": {
+      "cost": "Kosto të arsyeshme",
+      "quality": "Cilësi e lartë",
+      "technology": "Teknologji e avancuar",
+      "experience": "Eksperiencë profesionale",
+      "tourism": "Oportunitete turistike"
+    },
+    "packages": {
+      "title": "Paketat Tona",
+      "basic": {
+        "title": "Paketa Bazë",
+        "description": "Konsultim, pastrim dhe kurim i thjeshtë"
+      },
+      "premium": {
+        "title": "Paketa Premium",
+        "description": "Implantë dentare dhe protetika e avancuar"
+      },
+      "luxury": {
+        "title": "Paketa Luksoze",
+        "description": "Kurim i plotë dhe estetikë dentare"
+      }
+    },
+    "process": {
+      "title": "Procesi i Kurimit",
+      "step1": "Konsultim fillestar",
+      "step2": "Planifikim i personalizuar",
+      "step3": "Kurimi dentar",
+      "step4": "Ndjekje dhe kujdes"
+    }
+  },
+  "biography": {
+    "title": "Biografia",
+    "subtitle": "Prof.Ass.Dr. Fuat Bislimi",
+    "description": "Prof.Ass.Dr. Fuat Bislimi është specialist në protetikë me mbi 15 vjet eksperiencë në kujdesin dentar të shkallës së lartë.",
+    "education": "Edukimi",
+    "educationText": "Diplomuar në Fakultetin e Mjekësisë Dentare, specializim në protetikë në institucione ndërkombëtare të njohura.",
+    "experience": "Eksperienca",
+    "experienceText": "Mbi 15 vjet eksperiencë në praktikën dentare, me fokus në protetikë dhe implantë dentare.",
+    "achievements": "Arritjet",
+    "achievementsText": "Autor i shumë artikujve shkencorë dhe pjesëmarrës në konferenca ndërkombëtare të protetikës dentare.",
+    "specializations": "Specializimet",
+    "specializationsText": "Protetika, implantë dentare, kirurgji orale, estetikë dentare"
+  },
+  "gallery": {
+    "title": "Galeria",
+    "subtitle": "Para dhe Pas Kurimit",
+    "description": "Shikoni rezultatet e punës sonë dhe transformimet e bukura që kemi arritur për pacientët tanë.",
+    "beforeAfter": "Para dhe Pas",
+    "smileMakeover": "Transformimi i Buzëqeshjes",
+    "implants": "Implantë Dentare",
+    "prosthetics": "Protetika"
+  },
+  "contact": {
+    "title": "Kontakti",
+    "subtitle": "Na Kontaktoni",
+    "description": "Jemi këtu për t'ju ndihmuar me çdo pyetje ose për të rezervuar një termin.",
+    "form": {
+      "name": "Emri",
+      "email": "Email",
+      "phone": "Telefoni",
+      "message": "Mesazhi",
+      "submit": "Dërgo Mesazhin"
+    },
+    "info": {
+      "address": "Boris Kidric 49, Kumanovo 1300, Maqedonia e Veriut",
+      "phone": "+389(0)71208708",
+      "email": "info@drfuati.com",
+      "hours": "Hënë - Premte: 08:00 - 18:00"
+    }
+  },
+  "footer": {
+    "description": "Klinika Dentare Dr. Fuati - Kujdes dentar i shkallës së lartë në Kumanovë, Maqedonia e Veriut.",
+    "quickLinks": "Lidhje të Shpejta",
+    "services": "Shërbimet",
+    "contact": "Kontakti",
+    "followUs": "Na Ndiqni",
+    "rights": "Të gjitha të drejtat e rezervuara."
+  }
+}

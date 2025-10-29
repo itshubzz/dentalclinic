@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "dentalTourism": "Dental Tourism",
+    "biography": "Biography",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "bookAppointment": "Book Appointment",
+    "contactUs": "Contact Us",
+    "readMore": "Read More",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Working Hours"
+  },
+  "home": {
+    "title": "Dr. Fuati Dental Clinic",
+    "subtitle": "Prof.Ass.Dr. Fuat Bislimi - Specialist Prosthodontist",
+    "description": "We provide advanced dental services in Kumanovo, North Macedonia. Professional expertise in prosthodontics, dental implants, and oral surgery.",
+    "heroButton": "Book Appointment",
+    "welcomeTitle": "Welcome to Dr. Fuati Dental Clinic",
+    "welcomeDescription": "For over 15 years, we have been providing high-quality dental care for local and international patients. Our expertise in prosthodontics and dental implants makes us the preferred destination for dental tourism.",
+    "servicesTitle": "Our Services",
+    "servicesSubtitle": "Comprehensive and personalized dental care",
+    "tourismTitle": "Dental Tourism",
+    "tourismDescription": "Combine your vacation with high-quality dental care in North Macedonia.",
+    "testimonialsTitle": "What Our Patients Say",
+    "testimonialsSubtitle": "Real experiences from our patients"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Dr. Fuati Dental Clinic",
+    "description": "Our dental clinic is equipped with the latest technology and offers high-quality dental services in a comfortable and professional environment.",
+    "mission": "Our Mission",
+    "missionText": "To provide high-quality dental care that improves our patients' lives through advanced technology and professional expertise.",
+    "vision": "Our Vision",
+    "visionText": "To be the most trusted and advanced dental clinic in the region, offering international-standard services.",
+    "values": "Our Values",
+    "valuesText": "Professionalism, integrity, patient care, and continuous improvement are the values that guide us in every interaction with our patients."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive and personalized dental care",
+    "prosthodontics": {
+      "title": "Prosthodontics",
+      "description": "Restoring and recreating the function and appearance of teeth through advanced prosthetics."
+    },
+    "implants": {
+      "title": "Dental Implants",
+      "description": "Replacing missing teeth with high-quality dental implants."
+    },
+    "surgery": {
+      "title": "Oral Surgery",
+      "description": "Safe and advanced surgical procedures for various oral problems."
+    },
+    "tourism": {
+      "title": "Dental Tourism",
+      "description": "Special packages for international patients who want to combine dental care with vacation."
+    },
+    "aesthetic": {
+      "title": "Aesthetic Dentistry",
+      "description": "Improving the appearance of lips and teeth for a more beautiful smile."
+    }
+  },
+  "dentalTourism": {
+    "title": "Dental Tourism",
+    "subtitle": "Combine your vacation with high-quality dental care",
+    "description": "North Macedonia offers an ideal destination for dental tourism, combining high-quality dental care with natural beauty and rich regional culture.",
+    "whyChoose": "Why Choose North Macedonia?",
+    "advantages": {
+      "cost": "Reasonable costs",
+      "quality": "High quality",
+      "technology": "Advanced technology",
+      "experience": "Professional experience",
+      "tourism": "Tourism opportunities"
+    },
+    "packages": {
+      "title": "Our Packages",
+      "basic": {
+        "title": "Basic Package",
+        "description": "Consultation, cleaning and simple treatment"
+      },
+      "premium": {
+        "title": "Premium Package",
+        "description": "Dental implants and advanced prosthetics"
+      },
+      "luxury": {
+        "title": "Luxury Package",
+        "description": "Complete treatment and dental aesthetics"
+      }
+    },
+    "process": {
+      "title": "Treatment Process",
+      "step1": "Initial consultation",
+      "step2": "Personalized planning",
+      "step3": "Dental treatment",
+      "step4": "Follow-up and care"
+    }
+  },
+  "biography": {
+    "title": "Biography",
+    "subtitle": "Prof.Ass.Dr. Fuat Bislimi",
+    "description": "Prof.Ass.Dr. Fuat Bislimi is a prosthodontics specialist with over 15 years of experience in high-quality dental care.",
+    "education": "Education",
+    "educationText": "Graduated from the Faculty of Dental Medicine, specialized in prosthodontics at renowned international institutions.",
+    "experience": "Experience",
+    "experienceText": "Over 15 years of experience in dental practice, with focus on prosthodontics and dental implants.",
+    "achievements": "Achievements",
+    "achievementsText": "Author of numerous scientific articles and participant in international prosthodontics conferences.",
+    "specializations": "Specializations",
+    "specializationsText": "Prosthodontics, dental implants, oral surgery, dental aesthetics"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Before and After Treatment",
+    "description": "See the results of our work and the beautiful transformations we have achieved for our patients.",
+    "beforeAfter": "Before and After",
+    "smileMakeover": "Smile Makeover",
+    "implants": "Dental Implants",
+    "prosthetics": "Prosthetics"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in Touch",
+    "description": "We are here to help you with any questions or to book an appointment.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "address": "Boris Kidric 49, Kumanovo 1300, North Macedonia",
+      "phone": "+389(0)71208708",
+      "email": "info@drfuati.com",
+      "hours": "Monday - Friday: 08:00 - 18:00"
+    }
+  },
+  "footer": {
+    "description": "Dr. Fuati Dental Clinic - High-quality dental care in Kumanovo, North Macedonia.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  }
+}

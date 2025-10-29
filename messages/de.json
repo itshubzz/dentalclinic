@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "home": "Startseite",
+    "about": "Über Uns",
+    "services": "Leistungen",
+    "dentalTourism": "Zahntourismus",
+    "biography": "Biografie",
+    "gallery": "Galerie",
+    "contact": "Kontakt"
+  },
+  "common": {
+    "learnMore": "Mehr Erfahren",
+    "bookAppointment": "Termin Buchen",
+    "contactUs": "Kontaktieren Sie Uns",
+    "readMore": "Mehr Lesen",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "address": "Adresse",
+    "hours": "Öffnungszeiten"
+  },
+  "home": {
+    "title": "Dr. Fuati Zahnklinik",
+    "subtitle": "Prof.Ass.Dr. Fuat Bislimi - Facharzt für Prothetik",
+    "description": "Wir bieten fortschrittliche Zahnbehandlungen in Kumanovo, Nordmazedonien. Professionelle Expertise in Prothetik, Zahnimplantaten und Mundchirurgie.",
+    "heroButton": "Termin Buchen",
+    "welcomeTitle": "Willkommen in der Dr. Fuati Zahnklinik",
+    "welcomeDescription": "Seit über 15 Jahren bieten wir hochwertige Zahnbehandlungen für lokale und internationale Patienten. Unsere Expertise in Prothetik und Zahnimplantaten macht uns zum bevorzugten Ziel für Zahntourismus.",
+    "servicesTitle": "Unsere Leistungen",
+    "servicesSubtitle": "Umfassende und personalisierte Zahnbehandlung",
+    "tourismTitle": "Zahntourismus",
+    "tourismDescription": "Kombinieren Sie Ihren Urlaub mit hochwertiger Zahnbehandlung in Nordmazedonien.",
+    "testimonialsTitle": "Was Unsere Patienten Sagen",
+    "testimonialsSubtitle": "Echte Erfahrungen unserer Patienten"
+  },
+  "about": {
+    "title": "Über Uns",
+    "subtitle": "Dr. Fuati Zahnklinik",
+    "description": "Unsere Zahnklinik ist mit der neuesten Technologie ausgestattet und bietet hochwertige Zahnbehandlungen in einer komfortablen und professionellen Umgebung.",
+    "mission": "Unsere Mission",
+    "missionText": "Hochwertige Zahnbehandlung anzubieten, die das Leben unserer Patienten durch fortschrittliche Technologie und professionelle Expertise verbessert.",
+    "vision": "Unsere Vision",
+    "visionText": "Die vertrauenswürdigste und fortschrittlichste Zahnklinik der Region zu sein und internationalen Standard zu bieten.",
+    "values": "Unsere Werte",
+    "valuesText": "Professionalität, Integrität, Patientenbetreuung und kontinuierliche Verbesserung sind die Werte, die uns bei jeder Interaktion mit unseren Patienten leiten."
+  },
+  "services": {
+    "title": "Unsere Leistungen",
+    "subtitle": "Umfassende und personalisierte Zahnbehandlung",
+    "prosthodontics": {
+      "title": "Prothetik",
+      "description": "Wiederherstellung und Neugestaltung der Funktion und des Aussehens von Zähnen durch fortschrittliche Prothesen."
+    },
+    "implants": {
+      "title": "Zahnimplantate",
+      "description": "Ersatz fehlender Zähne mit hochwertigen Zahnimplantaten."
+    },
+    "surgery": {
+      "title": "Mundchirurgie",
+      "description": "Sichere und fortschrittliche chirurgische Eingriffe für verschiedene Mundprobleme."
+    },
+    "tourism": {
+      "title": "Zahntourismus",
+      "description": "Spezielle Pakete für internationale Patienten, die Zahnbehandlung mit Urlaub kombinieren möchten."
+    },
+    "aesthetic": {
+      "title": "Ästhetische Zahnheilkunde",
+      "description": "Verbesserung des Aussehens von Lippen und Zähnen für ein schöneres Lächeln."
+    }
+  },
+  "dentalTourism": {
+    "title": "Zahntourismus",
+    "subtitle": "Kombinieren Sie Ihren Urlaub mit hochwertiger Zahnbehandlung",
+    "description": "Nordmazedonien bietet ein ideales Ziel für Zahntourismus und kombiniert hochwertige Zahnbehandlung mit natürlicher Schönheit und reicher regionaler Kultur.",
+    "whyChoose": "Warum Nordmazedonien Wählen?",
+    "advantages": {
+      "cost": "Vernünftige Kosten",
+      "quality": "Hohe Qualität",
+      "technology": "Fortschrittliche Technologie",
+      "experience": "Professionelle Erfahrung",
+      "tourism": "Tourismusmöglichkeiten"
+    },
+    "packages": {
+      "title": "Unsere Pakete",
+      "basic": {
+        "title": "Basis-Paket",
+        "description": "Beratung, Reinigung und einfache Behandlung"
+      },
+      "premium": {
+        "title": "Premium-Paket",
+        "description": "Zahnimplantate und fortschrittliche Prothesen"
+      },
+      "luxury": {
+        "title": "Luxus-Paket",
+        "description": "Vollständige Behandlung und Zahnästhetik"
+      }
+    },
+    "process": {
+      "title": "Behandlungsprozess",
+      "step1": "Erstberatung",
+      "step2": "Personalisierte Planung",
+      "step3": "Zahnbehandlung",
+      "step4": "Nachsorge und Betreuung"
+    }
+  },
+  "biography": {
+    "title": "Biografie",
+    "subtitle": "Prof.Ass.Dr. Fuat Bislimi",
+    "description": "Prof.Ass.Dr. Fuat Bislimi ist ein Prothetik-Spezialist mit über 15 Jahren Erfahrung in hochwertiger Zahnbehandlung.",
+    "education": "Ausbildung",
+    "educationText": "Absolvent der Fakultät für Zahnmedizin, spezialisiert auf Prothetik an renommierten internationalen Institutionen.",
+    "experience": "Erfahrung",
+    "experienceText": "Über 15 Jahre Erfahrung in der zahnärztlichen Praxis mit Fokus auf Prothetik und Zahnimplantate.",
+    "achievements": "Erfolge",
+    "achievementsText": "Autor zahlreicher wissenschaftlicher Artikel und Teilnehmer an internationalen Prothetik-Konferenzen.",
+    "specializations": "Spezialisierungen",
+    "specializationsText": "Prothetik, Zahnimplantate, Mundchirurgie, Zahnästhetik"
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Vor und Nach der Behandlung",
+    "description": "Sehen Sie die Ergebnisse unserer Arbeit und die schönen Transformationen, die wir für unsere Patienten erreicht haben.",
+    "beforeAfter": "Vor und Nach",
+    "smileMakeover": "Lächeln-Transformation",
+    "implants": "Zahnimplantate",
+    "prosthetics": "Prothesen"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Kontaktieren Sie Uns",
+    "description": "Wir sind hier, um Ihnen bei Fragen zu helfen oder einen Termin zu vereinbaren.",
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "message": "Nachricht",
+      "submit": "Nachricht Senden"
+    },
+    "info": {
+      "address": "Boris Kidric 49, Kumanovo 1300, Nordmazedonien",
+      "phone": "+389(0)71208708",
+      "email": "info@drfuati.com",
+      "hours": "Montag - Freitag: 08:00 - 18:00"
+    }
+  },
+  "footer": {
+    "description": "Dr. Fuati Zahnklinik - Hochwertige Zahnbehandlung in Kumanovo, Nordmazedonien.",
+    "quickLinks": "Schnelle Links",
+    "services": "Leistungen",
+    "contact": "Kontakt",
+    "followUs": "Folgen Sie Uns",
+    "rights": "Alle Rechte vorbehalten."
+  }
+}
